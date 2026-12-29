@@ -65,10 +65,14 @@ const SidebarComponent = () => {
 
       {/* Sidebar */}
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex flex-col border-r border-white/10 bg-slate-950 px-4 py-6 transition-all duration-300 ease-in-out
-        ${collapsed ? "w-20" : "w-[270px]"}
-        ${menuOpen ? "translate-x-0" : "-translate-x-full"}
-        lg:translate-x-0`}
+     className={`fixed inset-y-0 left-0 z-50 flex flex-col
+    overflow-y-auto overscroll-contain scroll-smooth
+    scrollbar-thin scrollbar-thumb-slate-800 scrollbar-track-transparent
+    border-r border-white/10 bg-slate-950 px-4 py-6
+    transition-all duration-300 ease-in-out
+    ${collapsed ? "w-20" : "w-[270px]"}
+    ${menuOpen ? "translate-x-0" : "-translate-x-full"}
+    lg:translate-x-0`}
       >
         {/* Collapse Toggle */}
         <div
